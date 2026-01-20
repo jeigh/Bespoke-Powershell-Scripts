@@ -1,0 +1,74 @@
+# PowerShell Module Build Artifacts
+*.psm1.tmp
+*.ps1.tmp
+build/
+dist/
+out/
+publish/
+
+# PowerShell Gallery Publishing
+*.nupkg
+
+# Test Results
+TestResults/
+*.trx
+coverage.xml
+*.coverage
+
+# PowerShell Session Files
+*.ps1xml
+!*Format.ps1xml
+!*Types.ps1xml
+
+# Logs
+*.log
+logs/
+
+# Temporary Files
+*.tmp
+*.temp
+~$*
+
+# Windows System Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.idea/
+*.swp
+*.swo
+
+# PowerShell Credentials & Secrets
+*.credentials
+*credentials.ps1
+*secrets.ps1
+*.secret
+.env
+.env.local
+
+# Package Management
+packages/
+node_modules/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Backup Files
+*.bak
+*.backup
+*~
+
+# Output from specific tools
+ScriptAnalyzer/
+*.sarif
